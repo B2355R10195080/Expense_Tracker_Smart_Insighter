@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import { useNavigate } from "react-router-dom";
 import React, { useState } from "react";
-import axios from "axios";
+import api from "../services/api";
 
 function Register() {
   const navigate = useNavigate();
@@ -32,7 +32,7 @@ function Register() {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://127.0.0.1:8000/register", {
+      const res = await api.post("/register", {
         name,
         email: email.trim().toLowerCase(),
         password,

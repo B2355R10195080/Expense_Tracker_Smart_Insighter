@@ -1,0 +1,85 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build frontend",
+			"type": "shell",
+			"command": "cd frontend && npm install && npm run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build frontend",
+			"type": "shell",
+			"command": "cd frontend; npm --version; npm install; npm run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build frontend v2",
+			"type": "shell",
+			"command": "Set-Location frontend; npm.cmd --version; npm.cmd install; npm.cmd run build",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install backend deps",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Retry backend install",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Retry backend install",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install backend deps fixed",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install backend deps clean",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Install backend deps relaxed",
+			"type": "shell",
+			"command": "Set-Location Backend; py -3 -m pip install -r requirements.txt",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Check Vercel CLI",
+			"type": "shell",
+			"command": "Set-Location frontend; npx vercel --version",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

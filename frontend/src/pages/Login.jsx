@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar";
 import { useNavigate } from "react-router-dom";
 import React, { useState } from "react";
-import axios from "axios";
+import api from "../services/api";
 
 function Login({ setIsLoggedIn }) {
   const navigate = useNavigate();
@@ -31,7 +31,7 @@ function Login({ setIsLoggedIn }) {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://127.0.0.1:8000/login", {
+      const res = await api.post("/login", {
         email: email.trim().toLowerCase(),
         password,
       });

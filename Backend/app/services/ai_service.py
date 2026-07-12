@@ -4,7 +4,7 @@ def categorize_expense(description: str) -> str:
     categories = {
         "Food": [
             "pizza", "burger", "food", "restaurant", "dominos", "kfc",
-            "starbucks", "cafe", "coffee", "dinner", "lunch", "snacks"
+            "starbucks", "cafe", "coffee", "dinner", "lunch", "snacks","tea","drink"
         ],
         "Transport": [
             "uber", "ola", "bus", "train", "taxi", "metro", "flight",

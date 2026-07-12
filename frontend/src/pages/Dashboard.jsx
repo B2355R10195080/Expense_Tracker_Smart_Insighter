@@ -1,7 +1,7 @@
 import DashboardNavbar from "../components/DashboardNavbar";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../services/api";
 import "../dashboard.css";
 import { PieChart, Pie, Cell, Tooltip, Legend } from "recharts";
 import {ResponsiveContainer } from "recharts";
@@ -31,7 +31,7 @@ function Dashboard() {
   }, [message]);
 
   const fetchExpenses = async () => {
-    const res = await axios.get("http://127.0.0.1:8000/expenses/");
+    const res = await api.get("/expenses/");
     setExpenses(res.data);
   };
 
@@ -45,14 +45,14 @@ function Dashboard() {
   const handleAdd = async () => {
     if (!amount || !description || !date) { alert("Please fill all fields"); return; }
     if (editId) {
-      await axios.put(`http://127.0.0.1:8000/expenses/${editId}`, { amount, description, date });
+      await api.put(`/expenses/${editId}`, { amount, description, date });
       setMessage("Expense updated successfully ✅");
       setEditId(null);
     } else {
-      await axios.post("http://127.0.0.1:8000/expenses/", {
+      await api.post("/expenses/", {
         amount: Number(amount),
         description,
-        date: new Date().toISOString().split("T")[0]
+        date: date || new Date().toISOString().split("T")[0]
       });
       setMessage("Expense added successfully ✅");
     }
@@ -62,7 +62,7 @@ function Dashboard() {
   };
 
   const handleDelete = async (id) => {
-    await axios.delete(`http://127.0.0.1:8000/expenses/${id}`);
+    await api.delete(`/expenses/${id}`);
     fetchExpenses();
     setCurrentPage(1);
   };

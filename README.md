@@ -1,6 +1,30 @@
 # 💰 Expense Tracker with Smart Insighter
 
-## 📌 Overview
+## � Deployment
+
+### Backend
+- Deploy the Backend folder to Render or Heroku.
+- Set environment variable:
+  - DATABASE_URL=your_postgres_url
+- Start command:
+  - `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+
+### Frontend
+- Deploy the frontend folder to Vercel or Netlify.
+- Set environment variable:
+  - REACT_APP_API_URL=https://your-backend-url
+
+### Local run
+- Backend:
+  - `cd Backend`
+  - `pip install -r requirements.txt`
+  - `uvicorn app.main:app --reload`
+- Frontend:
+  - `cd frontend`
+  - `npm install`
+  - `npm start`
+
+## �📌 Overview
 
 A full-stack expense tracking application designed to help users manage daily expenses and gain meaningful insights into their spending behavior.
 
