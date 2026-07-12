@@ -40,10 +40,10 @@ def register(user: UserCreate, db: Session = Depends(get_db)):
         )
 
     # Optional minimum length validation
-    if len(user.password) < 8:
+    if len(user.password) < 6:
         raise HTTPException(
             status_code=400,
-            detail="Password must be at least 8 characters long"
+            detail="Password must be at least 6 characters long"
         )
 
     new_user = User(
