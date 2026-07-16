@@ -351,3 +351,33 @@ What you can explore:
 🔌 API Flow – How frontend and backend communicate
 
 👉  https://drive.google.com/file/d/1hBp0ALEPp3m7yUdM8J7dbMz6ixFavOTy/view?usp=sharing 
+
+## 🔗 Live Demo & Project Links
+
+### 🌐 Live Application
+Experience the deployed Expense Tracker with Smart Insighter:
+
+**Frontend (Live Demo):**  
+https://expense-tracker-smart-insighter.vercel.app
+
+### ⚙️ Backend API
+REST API hosted on Render:
+
+**API Base URL:**  
+https://expense-tracker-smart-insighter-1.onrender.com
+
+**API Documentation (Swagger UI):**  
+https://expense-tracker-smart-insighter-1.onrender.com/docs
+
+### 💻 Source Code
+**GitHub Repository:**  
+https://github.com/AryanBharti5080/Expense_Tracker_Smart_Insighter
+
+## 📌 Deployment Information
+
+- **Frontend:** Vercel
+- **Backend:** FastAPI on Render
+- **Database:** PostgreSQL
+- **Authentication:** Secure Password Hashing (bcrypt)
+- **API Testing:** Swagger UI & Postman
+
