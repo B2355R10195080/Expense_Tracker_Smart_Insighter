@@ -352,13 +352,14 @@ What you can explore:
 
 👉  https://drive.google.com/file/d/1hBp0ALEPp3m7yUdM8J7dbMz6ixFavOTy/view?usp=sharing 
 
+
 ## 🔗 Live Demo & Project Links
 
 ### 🌐 Live Application
 Experience the deployed Expense Tracker with Smart Insighter:
 
 **Frontend (Live Demo):**  
-https://expense-tracker-smart-insighter.vercel.app
+## https://expense-tracker-smart-insighter-d6xtkxok9.vercel.app
 
 ### ⚙️ Backend API
 REST API hosted on Render:
